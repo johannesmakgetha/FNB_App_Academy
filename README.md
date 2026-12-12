@@ -8,6 +8,21 @@ It includes my work from Phase 1 (Python Programming) and Phase 3 (App Developme
 
 ---
 
+## My App – Rank’ng
+
+**App Name:** Rank’ng  
+**Version:** 1.0.0  
+**Last Modified:** 12 December 2026
+
+### Download the App
+
+[Download Rank’ng](YOUR_DOWNLOAD_LINK_HERE)
+
+> **Note:** The download link will always point to the latest version of the app. It will be updated whenever a new version is released.
+
+---
+
+
 ## Course Overview
 
 Each unit included:
