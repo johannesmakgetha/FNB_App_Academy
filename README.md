@@ -96,6 +96,37 @@ This phase focuses on developing digital skills and understanding entrepreneursh
 
 </details>
 
+<details>
+<summary><strong>Phase 3 – Application Development</strong></summary>
+
+### Unit 0: Functions
+
+### Unit 1: User-Centred Design & Technical-Business Integration
+
+### Unit 2: OOP, File Handling & Error Management
+
+### Unit 3: Introduction to Flet
+
+### Unit 4: Multi-View Apps, Forms & Styling
+
+### Unit 5: Connecting Apps to Real-World Data via APIs
+
+### Unit 6: Capstone App – Build, Test & Refine
+
+For the completed capstone application, please visit the dedicated repository:
+
+[Capstone App Repository](https://github.com/johannesmakgetha/Mobile-Weather-App)
+
+</details>
+
+---
+
+This repository serves as a record of my learning journey, practical exercises, challenges and application development progress throughout the FNB App Academy.
+
+
+
+
+
 
 
 ## Course Overview
