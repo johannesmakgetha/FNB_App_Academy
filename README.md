@@ -22,6 +22,13 @@ It includes my work from Phase 1 (Python Programming) and Phase 3 (App Developme
 
 ---
 
+## Course Capstone App – Build, Test & Refine
+
+For my course capstone project, please refer to the dedicated repository:
+
+[Capstone App Repository](https://github.com/johannesmakgetha/Mobile-Weather-App)
+
+---
 
 ## Course Overview
 
