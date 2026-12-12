@@ -30,6 +30,67 @@ For my course capstone project, please refer to the dedicated repository:
 
 ---
 
+## About the Course
+
+This repository contains my work completed as part of the **FNB App Academy**, in collaboration with the **Johannesburg Business School**.
+
+The course consists of three phases:
+
+- **Phase 1:** Introduction to Python programming through hands-on exercises and practical challenges.
+- **Phase 2:** Digital Skills and Entrepreneurship.
+- **Phase 3:** Application Development.
+
+This repository currently contains my completed work from **Phase 1 and Phase 3**.
+
+---
+
+## Course Outline
+
+<details>
+<summary><strong>Phase 1 – Python Programming</strong></summary>
+
+### Lesson 1: Introduction to Python
+
+- Introduction to Python and basic syntax.
+- Practical task: `student_info.py`
+- Challenge: `concert_ticket_booker.py`
+
+### Lesson 2: Manipulating Strings
+
+- Working with string data, string methods and formatting.
+- Practical task: `string_formatter.py`
+- Challenge: `password_hint.py`
+
+### Lesson 3: Manipulating Numbers
+
+- Numeric data types and arithmetic operations.
+- Practical task: `calculator.py`
+- Challenge: `fuel_cost_calculator.py`
+
+### Lesson 4: Storage and Access
+
+- Lists and data storage.
+- Accessing and modifying stored data.
+- Practical task: `grade_classifier.py`
+- Challenge: `atm_sim.py`
+
+### Lesson 5: Selection of Tasks
+
+- Conditional statements (`if`, `elif`, `else`).
+- Decision-making in Python programs.
+- Practical task: `contact_book.py`
+- Challenge: `high_score_tracker.py`
+
+### Lesson 6: Repeating Tasks
+
+- `for` and `while` loops.
+- Practical task: `grade_report.py`
+- Challenge: `phone_search.py`
+
+</details>
+
+
+
 ## Course Overview
 
 Each unit included:
