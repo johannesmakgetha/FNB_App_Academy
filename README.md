@@ -89,6 +89,13 @@ This repository currently contains my completed work from **Phase 1 and Phase 3*
 
 </details>
 
+<details>
+<summary><strong>Phase 2 – Digital Skills & Entrepreneurship</strong></summary>
+
+This phase focuses on developing digital skills and understanding entrepreneurship.
+
+</details>
+
 
 
 ## Course Overview
