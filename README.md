@@ -1,5 +1,5 @@
 # FNB_App_Academy
-![FNB APP Image](images/Fnb_app.png)
+<img src="images/fnb_app_of_the_year.jpg" alt="FNB App Picture Cover" height="450" width="100%"> 
 
 ## FNB PREACADEMY INTRODUCTION TO PYTHON CODING
 
