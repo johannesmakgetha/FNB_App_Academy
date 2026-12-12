@@ -16,7 +16,7 @@ It includes my work from Phase 1 (Python Programming) and Phase 3 (App Developme
 
 ### Download the App
 
-[Download Rank’ng](YOUR_DOWNLOAD_LINK_HERE)
+[Download Rank’ng](https://drive.google.com/file/d/1QHxEwOiL-kcEcuf_FOsCN__qTu8_LuoR/view?usp=drive_link)
 
 > **Note:** The download link will always point to the latest version of the app. It will be updated whenever a new version is released.
 
