@@ -1,8 +1,12 @@
 <img src="images/fnb_app_of_the_year.jpg" alt="FNB App Picture Cover" height="450" width="100%"> 
 
-## FNB PREACADEMY INTRODUCTION TO PYTHON CODING
+# FNB Academy – Learning & App Development
 
-This repository contains my work completed as part of a **self-paced Introduction to Python Coding course**. The course consists of **six units** designed to introduce the fundamental concepts of Python programming through hands-on exercises and practical challenges.
+This repository contains my learning journey and projects completed as part of the **FNB App Academy**, in preparation for submitting my app to the **FNB App of the Year 2026** competition.
+
+It includes my work from Phase 1 (Python Programming) and Phase 3 (App Development).
+
+---
 
 ## Course Overview
 
