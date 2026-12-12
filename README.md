@@ -1,4 +1,3 @@
-# FNB_App_Academy
 <img src="images/fnb_app_of_the_year.jpg" alt="FNB App Picture Cover" height="450" width="100%"> 
 
 ## FNB PREACADEMY INTRODUCTION TO PYTHON CODING
