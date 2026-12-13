@@ -32,6 +32,12 @@ Get a glimpse of Rank’ng and explore its interface and features.
 
 > **Note:** The download link will always point to the latest version of the app. It will be updated whenever a new version is released.
 
+### App Documentation
+
+For more information about Rank’ng, including its features, development status, limitations and testing instructions, please read:
+
+[Rank’ng – App Overview & Testing Guide](Rank'ng_README.md)
+
 ---
 
 ## Course Capstone App – Build, Test & Refine
