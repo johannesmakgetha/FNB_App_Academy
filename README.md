@@ -16,6 +16,16 @@ It includes my work from Phase 1 (Python Programming) and Phase 3 (App Developme
 
 **About Rank’ng:** Rank’ng is a mobile-focused application designed to help users search for routes between taxi ranks and explore available taxi routes. It aims to make public transport information more accessible by allowing users to discover routes and view relevant travel information.
 
+### App Preview
+
+Get a glimpse of Rank’ng and explore its interface and features.
+
+<p align="center">
+  <img src="images/slide-1.png" width="30%" />
+  <img src="images/slide-2.png" width="30%" />
+  <img src="images/slide-3.png" width="30%" />
+</p>
+
 ### Download the App
 
 [Download Rank’ng](https://drive.google.com/file/d/1QHxEwOiL-kcEcuf_FOsCN__qTu8_LuoR/view?usp=drive_link)
