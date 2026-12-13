@@ -50,7 +50,7 @@ For my course capstone project, please refer to the dedicated repository:
 
 ## About the Course
 
-This repository contains my work completed as part of the **FNB App Academy**, in collaboration with the **Johannesburg Business School**.
+This repository contains my work as part of the **FNB App Academy**, in collaboration with the **Johannesburg Business School**.
 
 The course consists of three phases:
 
