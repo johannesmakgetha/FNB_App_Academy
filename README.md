@@ -58,8 +58,6 @@ The course consists of three phases:
 - **Phase 2:** Digital Skills and Entrepreneurship.
 - **Phase 3:** Application Development.
 
-This repository currently contains my completed work from **Phase 1 and Phase 3**.
-
 ---
 
 ## Course Outline
