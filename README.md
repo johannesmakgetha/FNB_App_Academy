@@ -18,7 +18,7 @@ It includes my work from Phase 1 (Python Programming) and Phase 3 (App Developme
 
 ### App Preview
 
-Get a glimpse of Rank’ng.
+Get a glimpse of Rank’ng App.
 
 <p align="center">
   <img src="images/slide-1.png" width="30%" />
